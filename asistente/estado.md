@@ -43,6 +43,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 
 ## Mail mensual Kairos (2026-11-25)
 - Plantilla Odoo id 40 OK (prueba recibida por Luis). Tarea programada `trig_0124Lgq3GQJEXVSrh1PtSLtz` ACTIVA: día 1, 9:07 Córdoba, envía la plantilla por la API de Odoo (sin código en Odoo ni Gmail). Autorizado por Luis sin confirmación cada vez.
+- 2026-12-01: el envío automático llegó SOLO a Luis (mail 301): la plantilla 40 tiene use_default_to=True, que ignora email_to. Reenviado solo a Griselda por Odoo (mail 302, sent) con OK de Luis. PENDIENTE (requiere OK de Luis): desactivar use_default_to en la plantilla 40 para que el 1/1 llegue a ambos; si no, reenviar a Griselda con email_values.
 - Primer envío real: 2026-12-01. Verificar ese día que salió (sin probar antes para no mandar mail a Griselda); si falló, enviarlo con Luis. Seguimiento de la actividad Kairos: persistente en rutinas.md.
 
 ## Notas operativas (2026-11-25)
