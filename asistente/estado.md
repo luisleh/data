@@ -13,7 +13,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Omnipaque 350: stock crítico (~3 semanas al 18/11) -> decidir pedido de importación (añadido 2026-11-18)
 - [ ] Ver la lista de Bassani (añadido 2026-11-25)
 - [ ] URGENTE: arreglar el envío de Ocasa a San Vicente (añadido 2026-11-25; vence 2026-11-26)
-- [ ] Consulta IECS N° 1102 (iodixanol) (añadido 2026-11-27; vence 2026-12-06): ver sección abajo. DECISIÓN de Daniel Costa (27/11): pasar el tema a GE y que GE defina los pasos; Vistazo NO responde ni contacta al IECS hasta tener instrucciones. Falta: enviar mail formal en inglés a Othon y Tiago (GE), cc Mauricio Arambillet y Daniel Costa (borrador en Gmail solo con emails de Luis; NO enviar)
+- [ ] Consulta IECS N° 1102 (iodixanol) (añadido 2026-11-27; vence dom 2026-12-06, práctico: vie 04/12): GE aceptó participar (30/11). Ver sección abajo. Vistazo NO contacta al IECS hasta que GE lo indique. Falta: coordinar con Eoin Moloney (GE HEOR, líder del borrador) y definir quién envía el formulario (GE sugiere el titular de autorización/MAH local)
 
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
@@ -30,6 +30,8 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - Evidencia: neutra vs iopromida (Reed RR 0,93); posible valor vs iohexol (Omnipaque) en intraarterial con insuf. renal (Heinrich, Reed). No citar metaanálisis 2022 (retractado 2023). Comparación de precio podría ser vs Omnipaque.
 - Reglas: no atribuir intención a Bayer/CAEME en escritos; declarar COI de GE/Vistazo; no sobrevender Visipaque.
 - No verificado: COI de Reed/Heinrich, KHA-CARI, cargo Glaser/Londero, estudios patrocinados por GE. Bloqueados: PubMed (anti-bot, no evadir), jacc.org, sciencedirect, bvsalud, valueinhealthjournal.
+- GE (30/11, Montserrat Chivite, Intl Market Access Lead): participar y responder. Dos instancias: consulta inicial (hasta 06/12) y consulta pública del borrador (90 días; ahí se ve PICO, comparadores y conclusiones). Eoin Moloney (HEOR GE) lidera el borrador del formulario y la coordinación. Equipo núcleo: Tiago Pires, Ricardo Germano (Medical Services LATAM), Eoin + Vistazo. Envío formal: GE propone hacerlo local vía el MAH (Vistazo/Lancaster, a confirmar). Otros en copia: Tanja Schnizer, Renata Conserva, Othon Aslanoglou.
+- Abiertos: ¿quién es el MAH y quién firma el envío? ¿se confirma recepción al IECS (pidieron confirmar)? ¿se comparte el informe preliminar con GE? Preparar insumos de Vistazo para Eoin (portafolio Omnipaque/Visipaque, datos locales).
 - Red: Default tiene ~34 hosts habilitados para esta investigación (editable en Settings).
 
 ## Resumen diario por mail (2026-12-01) - EN PAUSA
