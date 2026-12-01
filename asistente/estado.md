@@ -32,6 +32,10 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - No verificado: COI de Reed/Heinrich, KHA-CARI, cargo Glaser/Londero, estudios patrocinados por GE. Bloqueados: PubMed (anti-bot, no evadir), jacc.org, sciencedirect, bvsalud, valueinhealthjournal.
 - Red: Default tiene ~34 hosts habilitados para esta investigación (editable en Settings).
 
+## Resumen diario por mail (2026-12-01) - EN PAUSA
+- Luis pidió mail diario 7:07 a luis.lehmann@vistazogroup.com. Gmail/Calendar NO se pueden asociar a tareas programadas desde sesión (la org lo bloquea) -> tarea `trig_01Wjm2e1zk96GDJTemKwkjna` creada pero DESACTIVADA (no borrada).
+- Alternativa vía Odoo (patrón de la tarea Kairos): solo actividades Odoo + pendientes copiados; sin agenda de Calendar. Luis la aprobó (7:07 diario) pero luego pidió NO automatizar nada por ahora. No crear ni activar nada sin que Luis lo retome.
+
 ## En espera de terceros
 - Tanja (GE), folleto medio de contraste v.II: ella ya corrigió decimales (2026-11-18). Falta: Zane revisa redondeo (100,0); Lisandra evalúa aprobación para todo LATAM; al llegar el JB LATAM se quitan marcas DRAFT/JB y se genera versión imprimible/digital.
 
