@@ -15,6 +15,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] URGENTE: arreglar el envío de Ocasa a San Vicente (añadido 2026-11-25; vence 2026-11-26)
 - [ ] Consulta IECS N° 1102 (iodixanol) (añadido 2026-11-27; vence dom 2026-12-06, práctico: vie 04/12): GE aceptó participar (30/11). Ver sección abajo. Vistazo NO contacta al IECS hasta que GE lo indique. Falta: coordinar con Eoin Moloney (GE HEOR, líder del borrador) y definir quién envía el formulario (GE sugiere el titular de autorización/MAH local)
 
+- [ ] Hablar con Daniel por precio de 36.000 de contraste para Unión Personal (añadido 2026-12-03; vence lun 2026-12-07)
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
 ## Proyecto: cadencia de recompra (vendedores)
