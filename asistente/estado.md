@@ -12,7 +12,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Luis completa el Excel de clientes para precio especial (objetivo Bayer, prioridad, precio) y lo devuelve para ordenarlo (añadido 2026-11-19)
 - [ ] Omnipaque 350: stock crítico (~3 semanas al 18/11) -> decidir pedido de importación (añadido 2026-11-18)
 - [ ] Ver la lista de Bassani (añadido 2026-11-25)
-- [ ] URGENTE: arreglar el envío de Ocasa a San Vicente (añadido 2026-11-25; vence 2026-11-26)
+- [ ] Retirar unidades de San Vicente (añadido 2026-12-04; el envío de Ocasa ya se solucionó)
 - [ ] Consulta IECS N° 1102 (iodixanol) (añadido 2026-11-27; vence dom 2026-12-06, práctico: vie 04/12): GE aceptó participar (30/11). Ver sección abajo. Vistazo NO contacta al IECS hasta que GE lo indique. Falta: coordinar con Eoin Moloney (GE HEOR, líder del borrador) y definir quién envía el formulario (GE sugiere el titular de autorización/MAH local)
 
 - [ ] Hablar con Daniel por precio de 36.000 de contraste para Unión Personal (añadido 2026-12-03; vence lun 2026-12-07)
