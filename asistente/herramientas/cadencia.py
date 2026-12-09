@@ -3,7 +3,7 @@
 Uso: python3 cadencia.py [--por-defecto 30] [--salida ruta.csv]
 La clave API la inyecta el proxy del entorno; no se guarda aquí."""
 import json, sys, argparse, urllib.request, statistics
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from collections import defaultdict
 
 BASE = "https://lancaster-pharma.odoo.com/json/2/"
@@ -16,10 +16,13 @@ def rpc(model, method, body):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--por-defecto", type=int, default=30)
+    ap.add_argument("--meses", type=int, default=0, help="solo pedidos de los ultimos N meses (0 = todo)")
     ap.add_argument("--salida")
     a = ap.parse_args()
     hoy = date.today()
-    orders = rpc("sale.order", "search_read", {"domain": [["state", "in", ["sale", "done"]]],
+    dom = [["state", "in", ["sale", "done"]]]
+    if a.meses: dom.append(["date_order", ">=", (hoy - timedelta(days=round(a.meses*30.4))).isoformat()])
+    orders = rpc("sale.order", "search_read", {"domain": dom,
         "fields": ["partner_id", "user_id", "date_order", "amount_total", "order_line"], "limit": 5000})
     # cantidad total por pedido
     lines = rpc("sale.order.line", "search_read", {"domain": [["order_id", "in", [o["id"] for o in orders]], ["display_type", "=", False]],
@@ -39,7 +42,7 @@ def main():
             cad = statistics.median((fechas[i+1]-fechas[i]).days for i in range(n-1)); fuente = "historial"
         else:
             cad = a.por_defecto; fuente = "por defecto"
-        cad = max(cad, 1)
+        cad = max(round(cad), 1)
         dias = (hoy - fechas[-1]).days
         prox = fechas[-1].toordinal() + cad
         ratio = dias / cad
