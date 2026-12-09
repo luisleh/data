@@ -16,6 +16,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] IECS 1102 (iodixanol): consulta inicial ENVIADA por GE (Eoin, 2026-12-04). Queda seguimiento: consulta pública del borrador (90 días); puede requerir input de Vistazo (añadido 2026-11-27)
 
 - [ ] Pasar a Leandro el tema de alergias (añadido 2026-12-09)
+- [ ] Hacer plan de bomba para Maxi (añadido 2026-12-09)
 - [ ] Hablar con Daniel por precio de 36.000 de contraste para Unión Personal (añadido 2026-12-03; vence lun 2026-12-07)
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
