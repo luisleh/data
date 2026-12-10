@@ -28,3 +28,6 @@ Brasil: sin fabricante nacional hallado.
 ## Próximos pasos sugeridos
 - Faltan los importadores/distribuidores argentinos reales de Terumo, Teleflex, Merit, Cordis, Boston, Medtronic. Buscarlos en: (a) buscador de productos médicos de ANMAT ("introductor", "guía": titular PM e importador); (b) actas de licitaciones argentinas (adjudicatarios y marcas); (c) contacto de cada fabricante para Argentina.
 - Límites: sin tamaños de empresa ni vigencia de habilitaciones.
+
+## Referencia de precio (dicho por Luis, 2026-12-10)
+- Hemodinamia del Milstein gasta hoy entre USD 12 y USD 18 por unidad en introductor y cuerda (no se sabe cuál es cuál). Sirve de piso para comparar cotizaciones.
