@@ -19,7 +19,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Hacer plan de bomba para Maxi (añadido 2026-12-09)
 - [ ] Hospital Provincial: fijar reunión con los dueños (añadido 2026-12-10)
 - [ ] UP: gestión de cobranza (añadido 2026-12-10)
-- [ ] Diego Greenfeld (Hemodinamia del Milstein, varios centros): reunión hecha 2026-12-10; lo contactarán por compra de contraste. Interesados en introductores, cuerdas y descartables de hemodinamia (vías, etc.): buscar precios y ver si conseguimos mejores (añadido 2026-12-10)
+- [ ] Diego Greenfeld (Hemodinamia del Milstein, varios centros): reunión hecha 2026-12-10; lo contactarán por compra de contraste. Interesados en introductores, cuerdas y descartables de hemodinamia (vías, etc.): buscar precios y ver si conseguimos mejores. Búsqueda preliminar de proveedores en `archivo/proveedores-hemodinamia.md` (poco verificada; faltan distribuidores AR vía ANMAT) (añadido 2026-12-10)
 - [ ] Hablar con Daniel por precio de 36.000 de contraste para Unión Personal (añadido 2026-12-03; vence lun 2026-12-07)
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
