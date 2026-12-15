@@ -21,7 +21,6 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] UP: gestión de cobranza (añadido 2026-12-10)
 - [ ] Diego Greenfeld (Hemodinamia del Milstein, varios centros): reunión hecha 2026-12-10; lo contactarán por compra de contraste. Interesados en introductores, cuerdas y descartables de hemodinamia (vías, etc.). Referencia de lo que pagan hoy: USD 12 a 18 por unidad (no se sabe cuál es introductor y cuál cuerda): buscar precios y ver si conseguimos mejores. Búsqueda preliminar de proveedores en `archivo/proveedores-hemodinamia.md` y en el doc https://claude.ai/artifact/GN87AoggdeaGkEosj7iJwA (poco verificada; faltan distribuidores AR vía ANMAT) (añadido 2026-12-10). Además: continuar la gestión de la venta de unidades a Greenfeld (2026-12-14)
 - [ ] Decirle a Silvia que cotice los descartables para Conci (añadido 2026-12-14)
-- [ ] DIM (Clínica DIM Rivadavia): sin pedido cargado en Odoo en diciembre; Luis lo empieza otro día (añadido 2026-12-14)
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
 ## Proyecto: cadencia de recompra (vendedores)
