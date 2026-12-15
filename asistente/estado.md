@@ -1,7 +1,7 @@
 # Estado actual (actualizado: 2026-12-12)
 
 ## Jornada
-Inicio de hoy: 2026-12-14 08:26 (hora Argentina). Briefing ya entregado: sí
+Inicio de hoy: 2026-12-15 11:08 (hora Argentina). Briefing ya entregado: sí
 Luis en Uruguay (HQ Vistazo) 19 y 20/11 presentando análisis de ventas; prepara con el asistente antes de empezar.
 
 ## Pendientes abiertos
