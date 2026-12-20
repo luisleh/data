@@ -26,6 +26,8 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Decirle a Silvia que cotice los descartables para Conci (añadido 2026-12-14)
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
+- Contexto: reunión comercial 14/12 resumida en `archivo/reunion-comercial-2026-12-14.md` (leer solo si Luis lo pide o es relevante). Acción de Luis: copiloto comercial por voz (1-2 semanas).
+
 ## Proyecto: cadencia de recompra (vendedores)
 - Script: `asistente/herramientas/cadencia.py` (solo lectura Odoo; commit e94851e). Base: pedidos confirmados `sale.order` state sale/done (no hay facturas en Odoo). Cadencia = mediana de intervalos con >=3 compras, si no 30 días por defecto. Semáforo: verde <0,8, amarillo 0,8-1,3, rojo 1,3-2, en riesgo >2 (días sin comprar / cadencia).
 - 21 clientes, 3 vendedores (Luis Lehmann, Leandro Ruano, Silvia Drittanti); los 3 tienen email en Odoo. Posible cliente duplicado: Imágenes Pilar S.A. / Diagnóstico por Imágenes Pilar SA (fusionar en Odoo).
