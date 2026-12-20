@@ -9,3 +9,6 @@
 - Odoo conectado (2026-11-19): https://lancaster-pharma.odoo.com, base `lancaster-pharma`, versión saas~19.3. API JSON-2 (`POST /json/2/<modelo>/<método>`, header `X-Odoo-Database`); clave guardada en el entorno (proxy la inyecta, NO está en el repo). Solo lectura por defecto; crear/modificar (p. ej. mailing) solo con confirmación de Luis.
 - Excepción autorizada por Luis (2026-11-25): el mail mensual de Kairos se envía por Odoo (plantilla 40) vía tarea programada, sin pedir confirmación cada vez. No aplica a otros envíos.
 - Sin automatizaciones nuevas por ahora (2026-12-01): no crear/activar tareas programadas salvo pedido explícito de Luis. Gmail/Calendar no se pueden asociar a tareas programadas desde sesión.
+- No pasar contraseñas por chat ni guardarlas en el repo; el mail del asistente solo por conector OAuth (IMAP/POP3/SMTP bloqueados en el entorno). (2026-12-16)
+- Commit/push de contenido comercial (ventas, precios) puede ser bloqueado por el clasificador del entorno: Luis debe autorizar el comando exacto; guardar resúmenes sin precios. (2026-12-20)
+- Cuando Luis pide pendiente de varios ítems, anotar uno por línea con fecha de vencimiento si la dice. (2026-12-16)

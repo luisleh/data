@@ -1,8 +1,8 @@
-# Estado actual (actualizado: 2026-12-12)
+# Estado actual (actualizado: 2026-12-20)
 
 ## Jornada
 Inicio de hoy: 2026-12-15 11:08 (hora Argentina). Briefing ya entregado: sí
-Luis en Uruguay (HQ Vistazo) 19 y 20/11 presentando análisis de ventas; prepara con el asistente antes de empezar.
+Sesión cerrada por Luis el 2026-12-20. Próximo saludo = briefing completo.
 
 ## Pendientes abiertos
 Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
@@ -21,9 +21,11 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] UP: gestión de cobranza (añadido 2026-12-10)
 - [ ] Diego Greenfeld (Hemodinamia del Milstein, varios centros): reunión hecha 2026-12-10; lo contactarán por compra de contraste. Interesados en introductores, cuerdas y descartables de hemodinamia (vías, etc.). Referencia de lo que pagan hoy: USD 12 a 18 por unidad (no se sabe cuál es introductor y cuál cuerda): buscar precios y ver si conseguimos mejores. Búsqueda preliminar de proveedores en `archivo/proveedores-hemodinamia.md` y en el doc https://claude.ai/artifact/GN87AoggdeaGkEosj7iJwA (poco verificada; faltan distribuidores AR vía ANMAT) (añadido 2026-12-10). Además: continuar la gestión de la venta de unidades a Greenfeld (2026-12-14)
 - [ ] Pasar a Leandro los datos de comodato para DP Hemodinamia (añadido 2026-12-15)
+- [ ] Alergista de Córdoba (interesado en Visipaque y alergia): informe de evidencia en `archivo/alergia-contrastes-visipaque.md`. Hay borrador de mail propuesto (sin sobrevender: Visipaque NO tiene ventaja demostrada en alergia; reactividad cruzada con iohexol por cadena carbamoil; elegir alternativo por test cutáneo). Falta que Luis defina tono/adjunto PDF y el envío (añadido 2026-12-15)
 - [ ] Mandar artículos a Conci Carpinella (añadido 2026-12-16)
 - [ ] Avisar a Fissore el viernes 18/12 que el pedido llega el martes 22/12 (añadido 2026-12-16; vence 2026-12-18)
 - [ ] Decirle a Silvia que cotice los descartables para Conci (añadido 2026-12-14)
+- [ ] Cuenta de mail para el asistente (2026-12-16): Luis tiene mail de dominio (webmail Roundcube, IMAP/POP). Sin acceso desde el entorno: solo conector OAuth o reenvío a Gmail. Falta saber dominio/hosting y decisión
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
 
 - Contexto: reunión comercial 14/12 resumida en `archivo/reunion-comercial-2026-12-14.md` (leer solo si Luis lo pide o es relevante). Acción de Luis: copiloto comercial por voz (1-2 semanas).
