@@ -1,8 +1,7 @@
 # Estado actual (actualizado: 2026-12-20)
 
 ## Jornada
-Inicio de hoy: 2026-12-15 11:08 (hora Argentina). Briefing ya entregado: sí
-Sesión cerrada por Luis el 2026-12-20. Próximo saludo = briefing completo.
+Inicio de hoy: 2026-12-21 10:08 (hora Argentina). Briefing ya entregado: sí
 
 ## Pendientes abiertos
 Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
