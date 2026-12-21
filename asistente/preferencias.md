@@ -13,4 +13,4 @@
 - Commit/push de contenido comercial (ventas, precios) puede ser bloqueado por el clasificador del entorno: Luis debe autorizar el comando exacto; guardar resúmenes sin precios. (2026-12-20)
 - Cuando Luis pide pendiente de varios ítems, anotar uno por línea con fecha de vencimiento si la dice. (2026-12-16)
 - Equipo: a los vendedores se les dice "especialistas de producto". Diego Szendrowski (usuario Odoo, escribirlo con z) es especialista de producto/vendedor, trabaja a la par con Leandro Ruano, cada uno con su territorio (Diego: CABA/Buenos Aires). Silvia Drittanti también es vendedora. (2026-12-21)
-- Silver Cross America pasa a ser de Diego Szendrowski desde 2026-12-21 (antes figuraba con Leandro en los pedidos); considerarla en su cartera, no en la de Leandro.
+- Silver Cross America: pedidos históricos quedan con Leandro; desde 2026-12-21 los pedidos y la gestión son de Diego Szendrowski (no está en la cartera de Leandro).
