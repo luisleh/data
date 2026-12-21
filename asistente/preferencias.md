@@ -12,3 +12,4 @@
 - No pasar contraseñas por chat ni guardarlas en el repo; el mail del asistente solo por conector OAuth (IMAP/POP3/SMTP bloqueados en el entorno). (2026-12-16)
 - Commit/push de contenido comercial (ventas, precios) puede ser bloqueado por el clasificador del entorno: Luis debe autorizar el comando exacto; guardar resúmenes sin precios. (2026-12-20)
 - Cuando Luis pide pendiente de varios ítems, anotar uno por línea con fecha de vencimiento si la dice. (2026-12-16)
+- Equipo: a los vendedores se les dice "especialistas de producto". Diego Szendrowski (usuario Odoo, escribirlo con z) es especialista de producto/vendedor, trabaja a la par con Leandro Ruano, cada uno con su territorio (Diego: CABA/Buenos Aires). Silvia Drittanti también es vendedora. (2026-12-21)
