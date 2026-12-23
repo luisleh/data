@@ -11,11 +11,9 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Luis completa el Excel de clientes para precio especial (objetivo Bayer, prioridad, precio) y lo devuelve para ordenarlo (añadido 2026-11-19)
 - [ ] Omnipaque 350: stock crítico (~3 semanas al 18/11) -> decidir pedido de importación (añadido 2026-11-18)
 - [ ] Ver la lista de Bassani (añadido 2026-11-25)
-- [ ] San Vicente: HOY (14/12) Luis retira las unidades y las lleva a Cammar. Luego: continuar la gestión (añadido 2026-12-04; el envío de Ocasa ya se solucionó)
 - [ ] IECS 1102 (iodixanol): consulta inicial ENVIADA por GE (Eoin, 2026-12-04). Queda seguimiento: consulta pública del borrador (90 días); puede requerir input de Vistazo (añadido 2026-11-27)
 
 - [ ] Pasar a Leandro el tema de alergias (añadido 2026-12-09)
-- [ ] Hacer plan de bomba para Maxi (añadido 2026-12-09)
 - [ ] Hospital Provincial: fijar reunión con los dueños (añadido 2026-12-10)
 - [ ] UP: gestión de cobranza (añadido 2026-12-10)
 - [ ] Diego Greenfeld (Hemodinamia del Milstein, varios centros): reunión hecha 2026-12-10; lo contactarán por compra de contraste. Interesados en introductores, cuerdas y descartables de hemodinamia (vías, etc.). Referencia de lo que pagan hoy: USD 12 a 18 por unidad (no se sabe cuál es introductor y cuál cuerda): buscar precios y ver si conseguimos mejores. Búsqueda preliminar de proveedores en `archivo/proveedores-hemodinamia.md` y en el doc https://claude.ai/artifact/GN87AoggdeaGkEosj7iJwA (poco verificada; faltan distribuidores AR vía ANMAT) (añadido 2026-12-10). Además: continuar la gestión de la venta de unidades a Greenfeld (2026-12-14)
@@ -23,7 +21,6 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Alergista de Córdoba = Dr. Guillermo E. Lucena (h), Alergia e Inmunología, Hospital de Clínicas UNC (tarjeta recibida 2026-12-21). Informe PDF/Word armado (versión honesta: Visipaque sin ventaja demostrada en alergia; cadena carbamoil compartida con iohexol; elegir alternativo por test cutáneo; COI declarado); base en `archivo/alergia-contrastes-visipaque.md`. Falta que Luis lo revise y lo envíe (mail en la tarjeta; Gmail solo con OK de Luis) (añadido 2026-12-15)
 - [ ] Cerrar la cuenta de Hetzner (no funcionó para el asistente) (añadido 2026-12-21)
 - [ ] Mandar mail a Constantini con la propuesta del Congreso para el 3 de enero (añadido 2026-12-23; Luis pidió recordarlo; confirmar si el 3/1 es la fecha del Congreso o del plazo)
-- [ ] Mandar artículos a Conci Carpinella (añadido 2026-12-16)
 - [ ] Decirle a Silvia que cotice los descartables para Conci (añadido 2026-12-14)
 - [ ] Cuenta de mail para el asistente (2026-12-16): Luis tiene mail de dominio (webmail Roundcube, IMAP/POP). Sin acceso desde el entorno: solo conector OAuth o reenvío a Gmail. Falta saber dominio/hosting y decisión
 - [ ] Cadencia de recompra para vendedores (añadido 2026-11-21): ver sección abajo; falta que Luis confirme si llegó el mail de prueba y autorice el envío semanal (añadido 2026-11-21)
