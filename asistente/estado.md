@@ -22,6 +22,7 @@ Formato: `- [ ] tarea (añadido AAAA-MM-DD; vence AAAA-MM-DD opcional)`
 - [ ] Pasar a Leandro los datos de comodato para DP Hemodinamia (añadido 2026-12-15)
 - [ ] Alergista de Córdoba = Dr. Guillermo E. Lucena (h), Alergia e Inmunología, Hospital de Clínicas UNC (tarjeta recibida 2026-12-21). Informe PDF/Word armado (versión honesta: Visipaque sin ventaja demostrada en alergia; cadena carbamoil compartida con iohexol; elegir alternativo por test cutáneo; COI declarado); base en `archivo/alergia-contrastes-visipaque.md`. Falta que Luis lo revise y lo envíe (mail en la tarjeta; Gmail solo con OK de Luis) (añadido 2026-12-15)
 - [ ] Cerrar la cuenta de Hetzner (no funcionó para el asistente) (añadido 2026-12-21)
+- [ ] Mandar mail a Constantini con la propuesta del Congreso para el 3 de enero (añadido 2026-12-23; Luis pidió recordarlo; confirmar si el 3/1 es la fecha del Congreso o del plazo)
 - [ ] Mandar artículos a Conci Carpinella (añadido 2026-12-16)
 - [ ] Decirle a Silvia que cotice los descartables para Conci (añadido 2026-12-14)
 - [ ] Cuenta de mail para el asistente (2026-12-16): Luis tiene mail de dominio (webmail Roundcube, IMAP/POP). Sin acceso desde el entorno: solo conector OAuth o reenvío a Gmail. Falta saber dominio/hosting y decisión
